@@ -20,8 +20,9 @@ the tables have to match.
 |---|---|---|
 | [1 week, 10–17 November 2026](https://github.com/lauden-io/Bellweather/blob/main/docs/benchmark/2026-11-17-1-week.md) | [2026-11-17-1-week](https://github.com/lauden-io/Bellweather-Benchmark-Data/releases/tag/2026-11-17-1-week) | 10 November 23:00 to 17 November 19:00 UTC |
 | [2 weeks, 10–24 November 2026](https://github.com/lauden-io/Bellweather/blob/main/docs/benchmark/2026-11-24-2-weeks.md) | [2026-11-24-2-weeks](https://github.com/lauden-io/Bellweather-Benchmark-Data/releases/tag/2026-11-24-2-weeks) | 17 November 23:00 to 24 November 19:00 UTC |
+| [30 days, 10 November – 10 December 2026](https://github.com/lauden-io/Bellweather/blob/main/docs/benchmark/2026-12-10-30-days.md) | [2026-12-10-30-days](https://github.com/lauden-io/Bellweather-Benchmark-Data/releases/tag/2026-12-10-30-days) | 24 November 23:00 to 10 December 19:00 UTC |
 
-Next: 30 days (11 December 2026), 3 months, 6 months and 1 year.
+Next: 3 months (11 February 2027), 6 months and 1 year.
 
 ## What a release holds
 
